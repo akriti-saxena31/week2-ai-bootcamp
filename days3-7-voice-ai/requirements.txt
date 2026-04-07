@@ -1,0 +1,38 @@
+# Core
+openai>=1.30.0
+python-dotenv>=1.0.0
+
+# Audio
+sounddevice>=0.4.6
+soundfile>=0.12.1
+numpy>=1.24.0
+pygame>=2.5.0
+
+# TTS
+elevenlabs>=1.5.0
+
+# Pipecat voice AI framework (Day 3-4)
+pipecat-ai[silero,openai,elevenlabs,daily]>=0.0.50
+
+# Web server (Day 4)
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# WebSocket (Day 4 — Plivo audio streaming)
+websockets>=12.0
+aiohttp>=3.9.0
+
+# Database (Day 4+)
+psycopg2-binary>=2.9.9
+
+# Plivo SDK (Day 4)
+plivo>=4.50.0
+
+# LiveKit (Day 5 — optional)
+livekit>=0.11.0
+livekit-agents>=0.8.0
+livekit-plugins-openai>=0.6.0
+livekit-plugins-silero>=0.6.0
+
+# Deployment (Day 6)
+gunicorn>=21.2.0
